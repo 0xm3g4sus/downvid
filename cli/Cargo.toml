@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Official Downvid command-line client for downloading videos, photos and music"
 license = "MIT"
-repository = "https://github.com/0x0Megasus/downvid"
+repository = "https://github.com/0xm3g4sus/downvid"
 
 [[bin]]
 name = "downvid"

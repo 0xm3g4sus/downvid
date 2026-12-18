@@ -11,17 +11,17 @@ macOS / Linux:
 
 ```bash
 curl --proto '=https' --tlsv1.2 -LsSf \
-  https://github.com/0x0Megasus/downvid/releases/latest/download/downvid-installer.sh | sh
+  https://github.com/0xm3g4sus/downvid/releases/latest/download/downvid-installer.sh | sh
 ```
 
 Windows (PowerShell):
 
 ```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://github.com/0x0Megasus/downvid/releases/latest/download/downvid-installer.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/0xm3g4sus/downvid/releases/latest/download/downvid-installer.ps1 | iex"
 ```
 
 Prefer to inspect first? Download a platform archive and checksum from the
-[releases page](https://github.com/0x0Megasus/downvid/releases).
+[releases page](https://github.com/0xm3g4sus/downvid/releases).
 
 ## Usage
 
