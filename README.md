@@ -1,7 +1,7 @@
 # Downvid
 
 Download videos, photos and music from YouTube, TikTok, Instagram, Facebook,
-Pinterest, Twitter / X, Reddit, Vimeo and Dailymotion.
+Pinterest, Twitter / X and more..
 
 Web: https://downvid.cc/
 
