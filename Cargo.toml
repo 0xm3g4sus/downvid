@@ -1,0 +1,13 @@
+[workspace]
+members = ["cli"]
+resolver = "2"
+
+[profile.release]
+lto = "thin"
+strip = true
+codegen-units = 1
+
+# The profile that 'dist' will build with
+[profile.dist]
+inherits = "release"
+lto = "thin"
